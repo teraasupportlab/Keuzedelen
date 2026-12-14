@@ -1,11 +1,13 @@
-K0496 – Mediabeheer met pAAblo
+K0496 – Mediabeheer
 
-Plaats de map K0496 in de bestaande keuzedelenwebsite. Open index.html of menu.html.
+Start: index.html (of menu.html).
+Vier afbeeldingsknoppen: Workstation, Server, Netwerk, Afronding.
+Hoofdstukpagina’s volgen de layout van Sigrid Styling, All Connected en S&R Trucks.
 
-Inhoud: vier videocursussen (via de opgegeven LinkedIn Learning-collectie) en 15 dagtaken met alle stappen. Geen beroepsprojecten.
-Selectie Sigrid Styling: P1.03, P1.07, P1.09–P1.11, P1.13–P1.15, P1.19–P1.21.
-Selectie S&R Trucks: P3.01–P3.04.
+Workstation: Computer Components, Windows 11 Essential Training en Introduction to Linux; 11 dagtaken.
+Server: Windows Server 2022; P3.01–P3.04.
+Netwerk: Networking Basics; P2.07 en P2.08.
+Afronding: portfolio, controle, reflectie en bespreken. Geen beroepsprojecten.
 
-De menu’s, afbeeldingen en dagtaken werken lokaal. Videocursussen, externe bronnen en hulpbestanden vereisen internet. De eigenaar beheert toegang tot de LinkedIn-collectie.
-
-Bestaande instructie-inhoud is overgenomen van de geselecteerde dagtaken. Oorspronkelijke opdrachtnummers blijven herkenbaar.
+De Windows 11-video gebruikt de directe link. De overige videocursussen openen de opgegeven K0496-collectie.
+Plaats de volledige map K0496 op de bestaande keuzedelenwebsite. Internet en toegang tot LinkedIn Learning zijn nodig voor de videocursussen.
