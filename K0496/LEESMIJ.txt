@@ -1,0 +1,11 @@
+K0496 – Mediabeheer met pAAblo
+
+Plaats de map K0496 in de bestaande keuzedelenwebsite. Open index.html of menu.html.
+
+Inhoud: vier videocursussen (via de opgegeven LinkedIn Learning-collectie) en 15 dagtaken met alle stappen. Geen beroepsprojecten.
+Selectie Sigrid Styling: P1.03, P1.07, P1.09–P1.11, P1.13–P1.15, P1.19–P1.21.
+Selectie S&R Trucks: P3.01–P3.04.
+
+De menu’s, afbeeldingen en dagtaken werken lokaal. Videocursussen, externe bronnen en hulpbestanden vereisen internet. De eigenaar beheert toegang tot de LinkedIn-collectie.
+
+Bestaande instructie-inhoud is overgenomen van de geselecteerde dagtaken. Oorspronkelijke opdrachtnummers blijven herkenbaar.
