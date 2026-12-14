@@ -1,0 +1,708 @@
+/* ================================================================
+   Sigrid Styling - startpagina
+   Dit bestand bevat alleen de vormgeving van startpagina(1).html.
+   ================================================================ */
+
+:root {
+  /* Kleur 01 – hoofdkleur: #FF5900 */
+  --kleur-01: #FF5900;
+  /* Kleur 02 – lichte accentkleur: #F8CBAF */
+  --kleur-02: #F8CBAF;
+  /* Kleur 03 – zacht accent: #FF996E */
+  --kleur-03: #FF996E;
+  /* Kleur 04 – donker accent: #D2652A */
+  --kleur-04: #D2652A;
+
+  --hoofdkleur: var(--kleur-01);
+  --donker-accent: var(--kleur-04);
+  --ink: #101828;
+  --muted: #475467;
+  /* Neutrale transparante tekstvakken: geen gekleurde waas. */
+  --glass: rgba(255, 255, 255, 0.64);
+  --glass-strong: rgba(255, 255, 255, 0.76);
+  --glass-border: rgba(255, 255, 255, 0.42);
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.20);
+  --radius-xl: 24px;
+  --radius-lg: 20px;
+  --radius-md: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: transparent;
+}
+
+body {
+  display: grid;
+  place-items: start center;
+  overflow: hidden;
+}
+
+/* Het vaste Canvas-vlak van 1000 bij 500 pixels. */
+.page-shell {
+  width: min(1000px, 100vw);
+  height: 500px;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(circle at 18% 14%, rgb(255 153 110 / 0.23) 0 14%, transparent 34%),
+    radial-gradient(circle at 87% 88%, rgb(255 89 0 / 0.38) 0 19%, transparent 44%),
+    linear-gradient(160deg, #000000 0%, #1f1f1f 38%, var(--kleur-04) 68%, var(--kleur-01) 100%);
+  box-shadow: var(--shadow);
+}
+
+.page-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.06) 0 1px, transparent 1px 80px),
+    linear-gradient(0deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 80px);
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.content-grid {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 22px;
+  padding: 16px 22px;
+}
+
+.left-column,
+.right-column { min-width: 0; }
+
+.left-column {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 14px;
+}
+
+/* Halfdoorzichtige witte informatievakken. */
+.glass-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+}
+
+.assignment-card,
+.outcome-card {
+  padding: 18px 22px;
+  border-left: 8px solid var(--hoofdkleur);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin: 0 0 10px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: var(--glass-strong);
+  color: var(--donker-accent);
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.section-title {
+  margin: 0 0 9px;
+  font-size: 22px;
+  line-height: 1.08;
+  color: var(--ink);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.body-text {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.36;
+  color: #1f2937;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.82);
+  border: 1px solid rgba(255,255,255,0.60);
+  color: #111827;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+/* Rechterkolom met de drie linkknoppen. */
+.right-column {
+  display: flex;
+  flex-direction: column;
+  padding: 2px 0 0;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 9px;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.35);
+  white-space: nowrap;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, rgba(255,255,255,0.60), rgba(255,255,255,0.04));
+}
+
+.action-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.action-card {
+  display: grid;
+  grid-template-columns: 58px 1fr 26px;
+  align-items: center;
+  gap: 12px;
+  min-height: 82px;
+  padding: 12px 18px 12px 16px;
+  text-decoration: none;
+  color: inherit;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-left: 8px solid var(--hoofdkleur);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.action-card:hover,
+.action-card:focus-visible {
+  transform: translateY(-2px);
+  background: rgba(255, 239, 219, 0.82);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: rgba(255, 238, 218, 0.78);
+  color: var(--donker-accent);
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 900;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.55);
+}
+
+.action-title {
+  margin: 0 0 4px;
+  font-size: 20px;
+  line-height: 1.1;
+  font-weight: 850;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.action-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.26;
+  color: var(--muted);
+}
+
+.arrow {
+  color: var(--donker-accent);
+  font-size: 23px;
+  line-height: 1;
+  text-align: right;
+  font-weight: 900;
+}
+
+.project-card { min-height: 92px; }
+
+/* Extra ruimte tussen Beroepsproject en Zelfbeoordeling. */
+.self-review-card { margin-top: 18px; }
+
+/*
+   Menuachtergrond: alle lagen gebruiken alleen kleur 01 t/m 04.
+   Pas de vier kleurvariabelen bovenaan aan om het hele verloop te wijzigen.
+*/
+.menu-page,
+.menu-page .page-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 145% at -8% -30%, transparent 0 43%, color-mix(in srgb, var(--kleur-02) 52%, transparent) 43.4% 55%, transparent 55.4%),
+    radial-gradient(118% 150% at -10% 105%, transparent 0 40%, color-mix(in srgb, var(--kleur-03) 38%, transparent) 40.4% 51%, transparent 51.4%),
+    radial-gradient(145% 140% at 104% 105%, transparent 0 48%, color-mix(in srgb, var(--kleur-04) 56%, transparent) 48.4% 60%, transparent 60.4%),
+    linear-gradient(to bottom right, var(--kleur-02) 0%, var(--kleur-03) 25%, var(--kleur-01) 48%, #1f1f1f 76%, #000000 100%);
+}
+
+.menu-page .page-shell {
+  transform: translateY(9px);
+  min-height: 0;
+  box-shadow: none;
+}
+
+.menu-page .page-shell::before { background: none; }
+
+/* =================================================================
+   Fotopagina: de foto opent het menu in een halfdoorzichtige popup.
+   ================================================================= */
+.landing-page {
+  min-height: 100vh;
+  background: #1b120d;
+}
+
+.landing-shell {
+  width: min(1000px, 100vw);
+  height: min(500px, 100vh);
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow);
+}
+
+.landing-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #1b120d;
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.landing-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.landing-link:hover .landing-photo,
+.landing-link:focus-visible .landing-photo { transform: scale(1.035); }
+
+.landing-link:focus-visible { outline: 4px solid #fff; outline-offset: -8px; }
+
+.landing-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.24) 45%, rgba(0, 0, 0, 0.04) 72%);
+}
+
+.landing-copy {
+  position: absolute;
+  left: clamp(24px, 5vw, 62px);
+  bottom: clamp(26px, 6vw, 62px);
+  display: grid;
+  gap: 8px;
+  max-width: 420px;
+  font-size: clamp(15px, 2vw, 19px);
+  font-weight: 700;
+  line-height: 1.25;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.48);
+}
+
+.landing-copy strong {
+  font-size: clamp(32px, 5vw, 58px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.landing-kicker {
+  width: fit-content;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgb(210 101 42 / 0.92);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.landing-copy b { font-size: 1.3em; }
+
+/* Op een smal scherm wordt de startpagina onder elkaar gezet. */
+@media (max-width: 760px) {
+  body { overflow: auto; }
+
+  .page-shell {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border-radius: 0;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    padding: 18px;
+  }
+
+  .landing-page { overflow: hidden; }
+
+  .landing-shell {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+  }
+}
+
+/* =================================================================
+   Transparant popupvenster op de startpagina
+   De startpagina blijft zichtbaar achter dit venster.
+   ================================================================= */
+.page-modal {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5vh 2.5vw;
+  background: rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+.page-modal.is-open { display: flex; }
+
+.page-modal__window {
+  position: relative;
+  width: 95vw;
+  height: 95vh;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.52);
+  opacity: 0.92;
+}
+
+.page-modal__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: transparent;
+}
+
+.page-modal__close {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255,255,255,0.86);
+  border-radius: 50%;
+  background: rgba(16, 24, 40, 0.82);
+  color: #fff;
+  font-size: 27px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.32);
+}
+
+.page-modal__close:hover,
+.page-modal__close:focus-visible {
+  background: var(--hoofdkleur);
+  outline: 3px solid rgba(255,255,255,0.72);
+  outline-offset: 2px;
+}
+
+/* =================================================================
+   Gedeelde opmaak voor de drie pagina's in het popupvenster
+   ================================================================= */
+html,
+body { min-height: 100%; }
+
+body[data-page] {
+  display: block;
+  place-items: initial;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  background: transparent;
+}
+
+body[data-page] * { box-sizing: border-box; }
+
+body[data-page] .tab-wrapper {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background: linear-gradient(160deg, #000000 0%, #1f1f1f 38%, var(--kleur-01) 100%);
+}
+
+body[data-page] .banner {
+  height: 28%;
+  padding: 3.8% 4.6% 2%;
+  color: #fff;
+}
+
+body[data-page] .banner h1 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: clamp(24px, 2.5vw, 38px);
+  line-height: 1.08;
+}
+
+body[data-page] .banner p {
+  max-width: 870px;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(14px, 1.35vw, 19px);
+  line-height: 1.34;
+}
+
+body[data-page] .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 11px;
+}
+
+body[data-page] .chips span {
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.93);
+  color: #12333a;
+  font-size: clamp(11px, 1.08vw, 14px);
+  white-space: nowrap;
+}
+
+/* Beroepsproject: compacte ellipsen zodat ze op één regel passen. */
+body[data-page="beroepsproject"] .chips { gap: 5px; margin-top: 7px; }
+body[data-page="beroepsproject"] .chips span {
+  padding: 4px 8px;
+  font-size: clamp(10px, 0.94vw, 12px);
+}
+
+body[data-page] .tab-page {
+  display: flex;
+  gap: 14px;
+  height: 72%;
+  padding: 0 2% 2% 0;
+  overflow: hidden;
+}
+
+body[data-page] .tab-menu {
+  flex: 0 0 21%;
+  width: 21%;
+  padding: 10px 0 10px 12px;
+  overflow-y: auto;
+}
+
+body[data-page] .tab-button {
+  display: block;
+  width: 100%;
+  margin: 0 0 5px;
+  padding: 7px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.11);
+  color: #fff;
+  text-align: left;
+  font-size: clamp(11px, 1.1vw, 15px);
+  line-height: 1.14;
+  cursor: pointer;
+}
+
+body[data-page] .tab-button:hover,
+body[data-page] .tab-button.active {
+  background: var(--kleur-04);
+  color: #fff;
+}
+
+body[data-page] .tab-content-area {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  padding: 20px 28px;
+  overflow-y: auto;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.76);
+  color: #24343a;
+  backdrop-filter: blur(2px);
+}
+
+/* Zelfbeoordeling: maak ruimte onder de ellipsen. */
+body[data-page="zelfbeoordeling"] .banner { height: 31%; }
+body[data-page="zelfbeoordeling"] .tab-page { height: 69%; }
+body[data-page="zelfbeoordeling"] .tab-content-area { overflow-y: hidden; }
+
+body[data-page] .tab-content { display: none; }
+body[data-page] .tab-content.active { display: block; }
+
+body[data-page] .tab-content h2 {
+  margin: 0 0 8px;
+  color: var(--kleur-04);
+  font-size: clamp(22px, 2vw, 30px);
+}
+
+body[data-page] .tab-content p,
+body[data-page] .tab-content li {
+  color: #24343a;
+  font-size: clamp(13px, 1.25vw, 17px);
+  line-height: 1.34;
+}
+
+body[data-page] .tab-content p { margin: 0 0 8px; }
+body[data-page] .tab-content ul,
+body[data-page] .tab-content ol { margin: 5px 0 9px 21px; padding: 0; }
+body[data-page] .tab-content li { margin-bottom: 4px; }
+
+body[data-page] .note,
+body[data-page] .info {
+  margin: 9px 0;
+  padding: 9px 12px;
+  border-left: 5px solid var(--kleur-04);
+  border-radius: 10px;
+  background: rgba(247,250,251,0.74);
+}
+
+body[data-page] .badge {
+  display: inline-block;
+  margin-bottom: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--kleur-04);
+  color: #fff;
+  font-size: 13px;
+}
+
+body[data-page] .action-link,
+body[data-page] .resource-link,
+body[data-page] .helper-button {
+  display: inline-block;
+  margin: 4px 6px 4px 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--kleur-04);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+body[data-page] .action-link:hover,
+body[data-page] .resource-link:hover,
+body[data-page] .helper-button:hover {
+  background: var(--kleur-03);
+  color: #12333a;
+}
+
+/* Extra onderdelen van de dagtakenpagina. */
+body[data-page="dagtaken"] .banner { height: 25%; padding-top: 2.2%; }
+body[data-page="dagtaken"] .tab-page { height: 75%; }
+body[data-page="dagtaken"] .banner-row,
+body[data-page="dagtaken"] .helper-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+body[data-page="dagtaken"] .banner-text { flex: 0 0 auto; }
+body[data-page="dagtaken"] .task-picker {
+  flex: 0 0 340px;
+  min-width: 0;
+  margin-right: 56px;
+}
+body[data-page="dagtaken"] .task-picker select {
+  width: 100%;
+  padding: 9px 14px;
+  border: 2px solid rgba(255,255,255,0.95);
+  border-radius: 999px;
+  background: var(--kleur-02);
+  color: #5a3317;
+  font-weight: 700;
+}
+
+body[data-page="dagtaken"] .helper-row { justify-content: space-between; margin-top: 8px; }
+body[data-page="dagtaken"] .helper-row .chips { margin-top: 0; }
+body[data-page="dagtaken"] .helper-button { white-space: nowrap; }
+body[data-page="dagtaken"] .research-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin: 7px 0; }
+body[data-page="dagtaken"] .research-card { padding: 9px; border-left: 4px solid var(--kleur-04); border-radius: 10px; background: rgba(247,250,251,0.82); }
+body[data-page="dagtaken"] .research-card strong,
+body[data-page="dagtaken"] .research-log strong { color: var(--kleur-04); }
+body[data-page="dagtaken"] .research-log { display: grid; grid-template-columns: 130px 1fr; gap: 7px 10px; padding: 9px 10px; border-radius: 10px; background: rgba(255,255,255,0.58); }
+
+/* Extra onderdeel van de beroepsprojectpagina. */
+body[data-page="beroepsproject"] .banner { display: flex; gap: 22px; padding-top: 2.7%; }
+body[data-page="beroepsproject"] .banner-text { flex: 1 1 auto; min-width: 0; }
+body[data-page="beroepsproject"] .banner-image-link { position: relative; flex: 0 0 180px; height: 100%; overflow: hidden; border-radius: 13px; color: #fff; text-decoration: none; }
+body[data-page="beroepsproject"] .banner-image { width: 100%; height: 100%; object-fit: cover; display: block; }
+body[data-page="beroepsproject"] .banner-caption { position: absolute; right: 0; bottom: 0; left: 0; padding: 6px; background: rgba(0,0,0,0.55); text-align: center; font-size: 12px; }
+
+@media (max-width: 760px) {
+  .page-modal { padding: 2.5vh 2.5vw; }
+  .page-modal__window { width: 95vw; height: 95vh; border-radius: 14px; }
+  body[data-page] .banner { height: 31%; }
+  body[data-page] .tab-page { height: 69%; }
+  body[data-page] .tab-menu { flex-basis: 29%; width: 29%; }
+  body[data-page] .tab-content-area { padding: 14px; }
+  body[data-page="dagtaken"] .banner { height: 30%; }
+  body[data-page="dagtaken"] .tab-page { height: 70%; }
+  body[data-page="dagtaken"] .banner-row { align-items: flex-start; flex-direction: column; gap: 5px; }
+  body[data-page="dagtaken"] .task-picker { flex: 1 1 auto; width: 100%; min-width: 0; margin-right: 0; }
+  body[data-page="dagtaken"] .helper-row .chips { display: none; }
+  body[data-page="beroepsproject"] .banner-image-link { display: none; }
+}
+
+/* K0496: hoofdstukken met dezelfde context-, leeruitkomst- en lesindeling. */
+body.theme-workstation{--kleur-01:#ed782c;--kleur-02:#f8d7af;--kleur-03:#f2a762;--kleur-04:#a74d24}body.theme-server{--kleur-01:#2f80ed;--kleur-02:#d7eaff;--kleur-03:#7fb7f5;--kleur-04:#225a9d}body.theme-netwerk{--kleur-01:#9447f0;--kleur-02:#eadaff;--kleur-03:#bd91f2;--kleur-04:#67329f}body.theme-afronding{--kleur-01:#219c7a;--kleur-02:#d8f6e8;--kleur-03:#84d5b9;--kleur-04:#176a52}
+button,select{font:inherit}button{cursor:pointer}a{color:inherit}:focus-visible{outline:3px solid var(--kleur-01);outline-offset:3px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}.chapter-page .page-shell{width:100%;height:100vh;transform:none}.chapter-page .content-grid{grid-template-columns:1.04fr 1fr;padding:18px 24px;gap:22px}.chapter-page .assignment-card,.chapter-page .outcome-card{padding:18px 20px}.chapter-page .left-column{grid-template-rows:auto 1fr}.chapter-page .body-text{font-size:14px;line-height:1.45}.chapter-top{display:flex;justify-content:space-between;color:white;font-size:13px;margin:3px 0 20px}.chapter-top a{text-underline-offset:3px}.chapter-page .action-list{gap:10px;margin-bottom:8px}.chapter-page .action-card{min-height:84px;padding:12px 16px}.chapter-page .action-title{font-size:21px}.chapter-page .action-desc{font-size:13px}.chapter-page .route-tip{color:#fff;font-size:13px;line-height:1.4;margin:8px 6px}.chapter-page .section-heading{margin-bottom:13px}.chapter-page .icon-box{background:color-mix(in srgb,var(--kleur-02) 80%,white);font-size:24px}.chapter-page.theme-afronding .action-card{min-height:74px;padding:8px 16px}.chapter-page.theme-afronding .action-list{gap:8px}
+dialog.page-modal{border:0;max-width:none;max-height:none;width:100vw;height:100vh;margin:0;background:transparent;padding:1vh 1vw;overflow:hidden}dialog.page-modal[open]{display:flex}dialog.page-modal::backdrop{background:#0005;backdrop-filter:blur(2px)}.page-modal__window{width:98vw;height:98vh;opacity:1}.page-modal__close{top:7px;right:8px;background:var(--kleur-04);color:#fff;border:1px solid #fff;width:33px;height:33px;border-radius:50%}.page-modal__frame{background:transparent}
+body.reader-page[data-page] .banner{height:117px;padding:17px 52px 10px 24px}body.reader-page[data-page] .banner-row{display:flex;justify-content:space-between;align-items:center;gap:16px}body.reader-page[data-page] .banner h1{font-size:25px;margin:0 0 6px;white-space:nowrap}body.reader-page[data-page] .banner p{font-size:13px;margin:0}body.reader-page[data-page] .task-picker{flex:1;max-width:54%;margin:0}body.reader-page[data-page] .task-picker select{font-size:12px;padding:8px 11px}body.reader-page[data-page] .helper-row{margin-top:8px;display:flex;align-items:center;justify-content:space-between}body.reader-page[data-page] .chips{margin:0;gap:6px}body.reader-page[data-page] .chips span{font-size:11px;padding:5px 9px}body.reader-page[data-page] .helper-button{border:1px solid #ffffff80;border-radius:8px;background:#ffffff1a;color:white;font-size:11px;padding:6px 10px}body.reader-page[data-page] .tab-page{height:calc(100% - 117px);padding-bottom:12px;gap:14px}body.reader-page[data-page] .tab-menu{flex:0 0 22%;width:22%;overflow:hidden;padding:7px 0 5px 12px}body.reader-page[data-page] .tab-button{font-size:12px;line-height:1.2;padding:6px 10px;margin-bottom:4px}body.reader-page[data-page] .tab-content-area{padding:17px 23px 10px;display:flex;flex-direction:column;overflow:hidden}body.reader-page[data-page] .tab-content{flex:1;min-height:0;overflow:hidden}body.reader-page[data-page] .tab-content h2{font-size:23px;margin:0 0 13px}body.reader-page[data-page] .tab-content h3{font-size:15px;margin:11px 0 7px;color:var(--kleur-04)}body.reader-page[data-page] .tab-content p,body.reader-page[data-page] .tab-content li{font-size:14px;line-height:1.45}body.reader-page[data-page] .tab-content li{margin-bottom:6px}body.reader-page[data-page] .tab-content table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 12px}body.reader-page[data-page] .tab-content th,body.reader-page[data-page] .tab-content td{border-bottom:1px solid #0002;padding:8px;text-align:left;vertical-align:top}body.reader-page[data-page] .tab-content th{background:#fff7}body.reader-page[data-page] .tab-content code{font-family:Consolas,monospace;font-size:.95em}.reader-paging{height:36px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding-top:7px;border-top:1px solid #0002;gap:10px}.reader-paging.is-empty{visibility:hidden}.reader-paging button{background:var(--kleur-04);border:0;color:white;border-radius:7px;font-size:12px;padding:6px 11px}.reader-paging button:disabled{opacity:.35}.reader-paging span{font-size:11px}.course-card,.download-card{display:flex;align-items:center;gap:12px;width:100%;background:#fffa;border-left:5px solid var(--kleur-01);border-radius:11px;padding:11px 13px;color:#182a36;text-decoration:none;margin-bottom:8px}.course-card>div{flex:1}.course-card strong{font-size:15px;display:block;line-height:1.2}.course-card small{display:block;font-size:12px;color:#475467;margin-top:5px}.course-card .play{font-size:18px;color:var(--kleur-04)}.course-card:hover,.download-card:hover{background:#fff}.caption{font-size:11px!important;color:#475467!important}.download-card{display:grid;grid-template-columns:1fr 25px;gap:3px 10px;padding:10px 12px}.download-card strong{font-size:14px}.download-card span{font-size:11px;grid-column:1}.download-card b{grid-column:2;grid-row:1/3;font-size:22px}.resource-link{font-size:12px!important}.research-card span{display:block;font-size:12px;line-height:1.4;margin-top:5px}
+
+body.reader-page[data-page] .tab-menu.compact .tab-button{font-size:11px;line-height:1.15;padding:4px 8px;margin-bottom:3px}.download-card{padding:6px 11px;margin-bottom:5px;line-height:1.2}

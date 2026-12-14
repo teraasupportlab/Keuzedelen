@@ -1,0 +1,15 @@
+Geraadpleegde primaire bronnen bij het herstel van de lessen, 14 december 2026:
+
+Windows 11 systeemeisen en inrichting:
+https://www.microsoft.com/windows/windows-11-specifications
+https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements
+
+DHCP in Windows Server:
+https://learn.microsoft.com/windows-server/networking/technologies/dhcp/dhcp-top
+
+Directe videocursussen:
+https://www.linkedin.com/learning/computer-components-and-peripherals-for-it-technicians-22837007
+https://www.linkedin.com/learning/windows-11-essential-training-24699001
+https://www.linkedin.com/learning/introduction-to-linux-26985522
+https://www.linkedin.com/learning/windows-server-2022-installation-and-configuration
+https://www.linkedin.com/learning/networking-foundations-networking-basics

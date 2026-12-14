@@ -1,15 +1,18 @@
 K0496 – Mediabeheer
 
-Start: index.html (of menu.html).
-Vier afbeeldingsknoppen: Workstation, Server, Netwerk, Afronding.
-Eigen pAAblo-afbeeldingen voor alle vier hoofdstukken.
+Open index.html of menu.html. Het goedgekeurde startmenu met de vier pAAblo-knoppen is behouden.
 
-Workstation: Computer Components, Windows 11 Essential Training en Introduction to Linux; 11 dagtaken.
-Server: Windows Server 2022; P3.01–P3.04.
-Netwerk: Networking Basics; P2.07 en P2.08.
-Afronding: portfolio, controle, reflectie en bespreken. Geen beroepsprojecten.
+Hoofdstukken Workstation, Server en Netwerk:
+- Aparte knoppen Video’s, Dagtaken en Portfolio.
+- Video’s hebben een eigen lespagina met directe cursuslinks.
+- Dagtaken: opdracht kiezen bovenaan, stappen links, inhoud rechts.
+- Hulpbestanden: lege CSV-werkbladen voor systeemdocumentatie, softwarelog, testlog en bronnenlog.
+- De knop Terug naar de les herstelt de actieve opdracht na het bekijken van de hulpbestanden.
 
-De Windows 11-video gebruikt de directe link. De overige videocursussen openen de opgegeven K0496-collectie.
-Plaats de volledige map K0496 op de bestaande keuzedelenwebsite. Internet en toegang tot LinkedIn Learning zijn nodig voor de videocursussen.
+De selectie bevat dezelfde 17 dagtaken. Afronding bevat portfolio, controleren, reflecteren en bespreken. Geen beroepsprojecten.
 
-De vier losse knopafbeeldingen staan in assets/: knop-workstation.png, knop-server.png, knop-netwerk.png en knop-afronding.png. Elke knop opent het eigen hoofdstuk.
+Inhoudelijk hersteld: onvolledige computer- en gebruikersnamen, onbruikbare Windows-schijfgroottes, accountinstructie volgens schoolprocedure, gateway/DNS als afzonderlijke diensten, concrete functietests voor serverrollen en passende bewijzen per dagtaak.
+
+De lessen passen zich aan de hoogte van het pop-upvenster aan. Alleen langere inhoud krijgt vervolgpagina’s. Internet en toegang tot LinkedIn Learning zijn nodig voor de videocursussen.
+
+Nummering dagtaken: Workstation W01–W11; Server S01–S04; Netwerk N01–N02. Ook verwijzingen tussen opdrachten gebruiken deze codes.
