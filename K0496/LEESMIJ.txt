@@ -2,7 +2,7 @@ K0496 – Mediabeheer
 
 Start: index.html (of menu.html).
 Vier afbeeldingsknoppen: Workstation, Server, Netwerk, Afronding.
-Hoofdstukpagina’s volgen de layout van Sigrid Styling, All Connected en S&R Trucks.
+Eigen pAAblo-afbeeldingen voor alle vier hoofdstukken.
 
 Workstation: Computer Components, Windows 11 Essential Training en Introduction to Linux; 11 dagtaken.
 Server: Windows Server 2022; P3.01–P3.04.
@@ -11,3 +11,5 @@ Afronding: portfolio, controle, reflectie en bespreken. Geen beroepsprojecten.
 
 De Windows 11-video gebruikt de directe link. De overige videocursussen openen de opgegeven K0496-collectie.
 Plaats de volledige map K0496 op de bestaande keuzedelenwebsite. Internet en toegang tot LinkedIn Learning zijn nodig voor de videocursussen.
+
+De vier losse knopafbeeldingen staan in assets/: knop-workstation.png, knop-server.png, knop-netwerk.png en knop-afronding.png. Elke knop opent het eigen hoofdstuk.
